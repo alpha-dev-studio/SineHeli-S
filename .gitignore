@@ -1,0 +1,23 @@
+# Ignore the entire Output/ build directory
+Output/
+
+# Ignore stray Keil/assembler temp files 
+*.OBJ
+*.OMF
+*.M51
+*.LST
+*.lnp
+*.plg
+*.uvopt
+*.uvproj
+*.bak
+
+# Build Logs
+MakeHex_Result.txt
+
+# OS & Editor Junk
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+*.swp
