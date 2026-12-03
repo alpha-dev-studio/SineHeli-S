@@ -1,4 +1,4 @@
-# 🚁 SineHeli-S (Sinusoidal Helicopter - Silabs) — EARLY BETA
+# SineHeli-S (Sinusoidal Helicopter - Silabs) — EARLY BETA
 
 > **⚠️ EARLY BETA SOFTWARE — FLASH AT YOUR OWN RISK**
 >
