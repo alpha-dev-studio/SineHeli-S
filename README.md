@@ -23,7 +23,7 @@ Instead of stepping abruptly between discrete 60° commutation states during ini
 
 ## 🙏 Tribute & Credits
 
-**SineHeli-S** is built directly on top of **`BLHeli_S` (Brushless Helicopter - Silabs)** by **Steffen Skaug (`4712`)**.
+**SineHeli-S** is built directly on top of **`BLHeli_S`** by **Steffen Skaug (`4712`)**.
 
 All low-level MOSFET gate-driver abstractions, dead-time delays (`FETON_DELAY`), closed-loop back-EMF commutation, thermal/voltage protections, and configurator EEPROM structures remain intact from `BLHeli_S REV16.7`. This project is licensed under the **GNU General Public License v3.0 (GPLv3)** so the source code remains open and free for everyone.
 
@@ -99,7 +99,7 @@ Pre-compiled `.HEX` files for **528 `L` and `H` layouts** (`A_L_0` through `Z_H_
 ## 🚀 Flashing Instructions (Flash at Your Own Risk)
 
 1. **Read Your Current ESC Layout:** Connect your ESC to **ESC Configurator**, **BLHeli Configurator**, or **BLHeliSuite** and verify your exact target code (e.g., `J-L-30` or `H-H-40`). **Never flash a mismatched layout or `H`/`L` variant.**
-2. **Select the Matching `.HEX` File:** Locate `<YOUR_LAYOUT>_SineHeli-S_v1.0.HEX` in the **`HexFiles/`** folder.
+2. **Select the Matching `.HEX` File:** from releases.
 3. **Flash Local File:**
    * Choose **Flash Firmware** -> **Select File Locally** in your configurator (or flash via an Arduino 4WAY-IF / C2 programmer).
    * *Note: Because `SineHeli-S` keeps the `REV16.7` EEPROM map intact for configurator compatibility, your configurator will still display version `16.7` after flashing.*
